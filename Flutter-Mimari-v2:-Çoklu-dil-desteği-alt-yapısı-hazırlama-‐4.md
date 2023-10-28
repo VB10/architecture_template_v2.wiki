@@ -1,0 +1,13 @@
+[PR: https://github.com/VB10/architecture_template_v2/pull/2](https://github.com/VB10/architecture_template_v2/pull/2)
+
+# Dil desteği
+
+2023 yılında çoklu dil desteği olmazsa olmaz konulardan bir tanesi. Burada easy localization paketi kullanarak işlemlerimizi yaparken önüne bir manager kodu ekleyerek bu işlemleri global olarak yönetmeyi sağlıyoruz. Bir script eklerken sizlerin daha hızlı kullanamsı adına üzerine localization dosyanızı nasıl kullanmanız gerektiğini alıyorum.
+
+[Easy Localization Paketi](https://pub.dev/packages/easy_localization)
+
+
+
+
+
+ 
