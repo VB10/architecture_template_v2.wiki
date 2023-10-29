@@ -3,5 +3,6 @@ Cumhuriyet'in 100.yılını kutlarken bu günlere yıllar sonra baktığımda bi
 
 > Atam evlatların gösterdiğin yolu daha ileri götürmek için yeri geldiğinde kavga ederek yari geldiğinde yalnız kalarak ama daima dimdik ileri götürüyor. Ben senin yolunda senin bıraktığın gençliğe iyi bilgiyi özel bilgiyi arada hiçbir şey olmadan kendi dilimizde anlatarak bıraktığım için mutlu ve gururluyum.
 
-![WhatsApp Image 2023-10-26 at 01 13 11](https://github.com/VB10/architecture_template_v2/assets/17102578/47fe0ac8-9599-4383-a0d6-f286d7d5a32f)
 
+
+![Beyaz Animasyonlu 29 Ekim Cumhuriyet Bayramı Instagram Hikayesi](https://github.com/VB10/architecture_template_v2/assets/17102578/164632fc-8083-4844-863e-befc64978643)
